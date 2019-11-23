@@ -1,1 +1,2 @@
-Welcome to the ze_mailer wiki!
+# ze_mailer
+A complete email tool for growth hacking
